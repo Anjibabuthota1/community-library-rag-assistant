@@ -1,0 +1,13 @@
+[
+  {"question": "What are the library opening hours?", "contains": ["Monday", "Saturday", "9:00", "6:00"]},
+  {"question": "Is the library open on Sundays?", "contains": ["closed", "Sunday"]},
+  {"question": "Who can get standard membership?", "contains": ["16"]},
+  {"question": "Is standard membership free?", "contains": ["free"]},
+  {"question": "How many books can a member borrow?", "contains": ["three"]},
+  {"question": "What is the normal lending period?", "contains": ["14"]},
+  {"question": "Can a book be renewed?", "contains": ["renewed", "seven"]},
+  {"question": "What is the overdue charge?", "contains": ["GBP", "day"]},
+  {"question": "How long can a visitor use a public computer?", "contains": ["30"]},
+  {"question": "Can children enter alone?", "contains": ["under", "12", "adult"]},
+  {"question": "Can non-members use the reading room?", "contains": ["reading room", "membership"]}
+]
